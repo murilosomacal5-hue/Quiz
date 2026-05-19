@@ -8,16 +8,16 @@ const questoes = [
     correta: 1 },
 
     { pergunta: "qual linguagem roda no navegador?", 
-    opcoes: ["JavaScript", "JavaScript", "JavaScript", "JavaScript"], 
+    opcoes: ["c#", "css", "JavaScript", "Portugol"], 
     correta: 2 },
 
-    { pergunta: "Qual a capital dos Países?", 
+    { pergunta: "Qual a capital dos Países Baixos?", 
     opcoes: ["Amsterdã", "Alemanha", "Japão", "Rússia"], 
     correta: 0 }, 
 
     { pergunta: "Quanto vale um Euro em Reais?", 
     opcoes: ["5,84", "5,85", "5,94", "não sei"], 
-    correta: 3 }
+    correta: 0 }
  ];
 
 const pergunta = document.getElementById("pergunta");
